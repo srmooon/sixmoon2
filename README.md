@@ -2,13 +2,13 @@
 
 **sixmoon 2** is **srmoon**'s compatibility layer that runs Xbox Series games on PC, from your own dump. It is the new generation of [sixmoon](https://github.com/srmooon/sixmoon): a new engine underneath, with everything from sixmoon on top.
 
-This repository is the project's showcase and release page. The code and the downloads live on the project's own host:
+This repository is the project's showcase and release page. The code lives on the project's own host:
 
 - **Code:** https://git.gtahub.st/Srmoon/sixmoon
-- **Download (latest):** https://git.gtahub.st/Srmoon/sixmoon/releases/latest (`sixmoon-setup.exe` is the easiest)
+- **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon2/releases/latest). It is only the installer: it fetches the newest sixmoon 2 from the project's own releases at https://git.gtahub.st/Srmoon/sixmoon/releases and installs it.
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
-Each new version is also listed in this repository's Releases, with its notes and a link to the download.
+Each new version is listed in this repository's Releases with its notes.
 
 ![sixmoon 2 launcher](launcher.png)
 
