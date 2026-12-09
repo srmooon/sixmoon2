@@ -12,7 +12,7 @@
 
 - **Download:** `sixmoon-setup.exe` from this repository's [Releases](https://github.com/srmooon/sixmoon3/releases/latest). It is only the installer: it fetches the newest sixmoon from the project's own releases at https://git.gtahub.st/Srmoon/sixmoon/releases and installs it.
 - **Code:** https://git.gtahub.st/Srmoon/sixmoon
-- **Site:** https://sixmoon2.netlify.app (requirements, "Can my PC run it?" and the live ranking)
+- **Site:** https://sixmoon.org (requirements, "Can my PC run it?" and the live ranking)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): report bugs, ask for help, follow the news and talk to srmoon directly.
 
 ### What is new in 3.0
@@ -117,7 +117,7 @@ O **sixmoon 3** é a camada de compatibilidade do **srmoon** que roda jogos de X
 
 - **Download:** o `sixmoon-setup.exe` nas [versões (Releases)](https://github.com/srmooon/sixmoon3/releases/latest) deste repositório. Ele é só o instalador: baixa o sixmoon mais novo das versões do próprio projeto em https://git.gtahub.st/Srmoon/sixmoon/releases e instala.
 - **Código:** https://git.gtahub.st/Srmoon/sixmoon
-- **Site:** https://sixmoon2.netlify.app (requisitos, "Meu PC roda?" e o ranking ao vivo)
+- **Site:** https://sixmoon.org (requisitos, "Meu PC roda?" e o ranking ao vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): mande bugs, peça ajuda, acompanhe as novidades e fale direto com o srmoon.
 
 ### O que tem de novo na 3.0
@@ -222,7 +222,7 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 - **Descarga:** `sixmoon-setup.exe` en las [versiones (Releases)](https://github.com/srmooon/sixmoon3/releases/latest) de este repositorio. Es solo el instalador: descarga el sixmoon más nuevo de las versiones del propio proyecto en https://git.gtahub.st/Srmoon/sixmoon/releases y lo instala.
 - **Código:** https://git.gtahub.st/Srmoon/sixmoon
-- **Sitio:** https://sixmoon2.netlify.app (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
+- **Sitio:** https://sixmoon.org (requisitos, "¿Mi PC lo corre?" y el ranking en vivo)
 - **Discord:** [discord.gg/bxB7v6ghkU](https://discord.gg/bxB7v6ghkU): reporta errores, pide ayuda, sigue las novedades y habla directo con srmoon.
 
 ### Qué hay de nuevo en 3.0
