@@ -102,7 +102,7 @@ What your PC needs, what this PC has, and the downloads the game uses.
 
 ### Requirements
 
-- An NVIDIA GeForce RTX graphics card. AMD and Intel cards are not supported.
+- An NVIDIA GeForce RTX graphics card with 10 GB of video memory or more (RTX 3080 10 GB, RTX 3060 12 GB and up). With less, the launcher warns you, but the game still starts. AMD and Intel cards are not supported.
 - Windows 10/11, 64-bit.
 - 16 GB of RAM at least, 32 GB recommended.
 - Your own dump of the game (not included).
@@ -207,7 +207,7 @@ O que o seu PC precisa, o que este PC tem e os downloads que o jogo usa.
 
 ### Requisitos
 
-- Uma placa de vídeo NVIDIA GeForce RTX. Placas AMD e Intel não são suportadas.
+- Uma placa de vídeo NVIDIA GeForce RTX com 10 GB de memória de vídeo ou mais (RTX 3080 10 GB, RTX 3060 12 GB pra cima). Com menos, o launcher avisa, mas o jogo abre. Placas AMD e Intel não são suportadas.
 - Windows 10/11, 64 bits.
 - 16 GB de RAM no mínimo, 32 GB recomendado.
 - O seu próprio dump do jogo (não vem junto).
@@ -312,7 +312,7 @@ Lo que tu PC necesita, lo que tiene este PC y las descargas que usa el juego.
 
 ### Requisitos
 
-- Una tarjeta gráfica NVIDIA GeForce RTX. Las tarjetas AMD e Intel no son compatibles.
+- Una tarjeta gráfica NVIDIA GeForce RTX con 10 GB de memoria de vídeo o más (RTX 3080 10 GB, RTX 3060 12 GB en adelante). Con menos, el launcher avisa, pero el juego abre. Las tarjetas AMD e Intel no son compatibles.
 - Windows 10/11, 64 bits.
 - 16 GB de RAM como mínimo, 32 GB recomendado.
 - Tu propio dump del juego (no incluido).
